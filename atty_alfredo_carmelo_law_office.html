@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atty. Alfredo Carmelo LAW OFFICE | Justice. Integrity. Service.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp legal & UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            950: '#160204',
+                            900: '#2b0408',
+                            850: '#3d060b',
+                            800: '#540810',
+                            700: '#7a0c16',
+                            600: '#a3111f',
+                        },
+                        gold: {
+                            100: '#fef9e7',
+                            200: '#fcf0c3',
+                            300: '#f9e08b',
+                            400: '#f4ca4d',
+                            500: '#d4af37',
+                            600: '#b38b22',
+                            700: '#8a6614',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'shimmer': 'shimmer 3s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% center' },
+                            '100%': { backgroundPosition: '200% center' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Luxury Crimson & Gold Atmospheric Gradients + Glassmorphism */
+        body {
+            background-color: #160204;
+            background-image: 
+                radial-gradient(circle at 85% 8%, rgba(212, 175, 55, 0.16) 0%, transparent 42%),
+                radial-gradient(circle at 12% 18%, rgba(163, 17, 31, 0.35) 0%, transparent 48%),
+                radial-gradient(circle at 80% 52%, rgba(122, 12, 22, 0.28) 0%, transparent 50%),
+                radial-gradient(circle at 20% 85%, rgba(212, 175, 55, 0.11) 0%, transparent 45%),
+                linear-gradient(165deg, #2b0408 0%, #160204 38%, #240307 72%, #120103 100%);
+            background-attachment: fixed;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        /* Metallic Gold Text Effect matching logo */
+        .text-gold-metallic {
+            background: linear-gradient(135deg, #fff3b8 0%, #f4ca4d 28%, #d4af37 55%, #f9e08b 78%, #b38b22 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0px 4px 20px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Silver Metallic Text for "LAW OFFICE" */
+        .text-silver-metallic {
+            background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 48%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Core Glassmorphic Surfaces */
+        .glass-panel {
+            background: linear-gradient(135deg, rgba(61, 6, 11, 0.45) 0%, rgba(22, 2, 4, 0.68) 100%);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(212, 175, 55, 0.24);
+            box-shadow: 
+                0 12px 40px -10px rgba(0, 0, 0, 0.65),
+                inset 0 1px 0 0 rgba(255, 243, 184, 0.18);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(84, 8, 16, 0.32) 0%, rgba(26, 3, 6, 0.65) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(255, 243, 184, 0.08),
+                transparent
+            );
+            transform: skewX(-25deg);
+            transition: left 0.75s ease;
+            pointer-events: none;
+        }
+
+        .glass-card:hover::before {
+            left: 160%;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(244, 202, 77, 0.55);
+            box-shadow: 
+                0 20px 45px -10px rgba(0, 0, 0, 0.75),
+                0 0 25px rgba(212, 175, 55, 0.18),
+                inset 0 1px 0 0 rgba(255, 243, 184, 0.3);
+        }
+
+        .glass-nav {
+            background: rgba(24, 3, 6, 0.72);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+        }
+
+        .glass-input {
+            background: rgba(18, 2, 4, 0.58);
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            color: #fff;
+            transition: all 0.3s ease;
+        }
+
+        .glass-input:focus {
+            outline: none;
+            border-color: #f4ca4d;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.18);
+            background: rgba(34, 4, 8, 0.75);
+        }
+
+        /* Luxury Gold Button */
+        .btn-gold {
+            background: linear-gradient(135deg, #f9e08b 0%, #d4af37 50%, #b38b22 100%);
+            color: #1b0305;
+            font-weight: 700;
+            box-shadow: 0 6px 24px rgba(212, 175, 55, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 32px rgba(244, 202, 77, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            filter: brightness(1.06);
+        }
+
+        /* Decorative Gold Sweeping Ribbon Accents (inspired by logo corners) */
+        .ribbon-curve {
+            position: absolute;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #160204;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #b38b22, #7a0c16);
+            border-radius: 9999px;
+        }
+
+        /* Reveal on Scroll Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-crimson-950">
+
+    <!-- Ambient Floating Light Orbs & Swooping Gold Ribbons -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <!-- Top-Right Sunburst Glow (from logo top right) -->
+        <div class="absolute -top-32 -right-32 w-[550px] h-[550px] rounded-full bg-gradient-to-br from-amber-400/25 via-orange-600/10 to-transparent blur-3xl animate-pulse-slow"></div>
+        <!-- Left Crimson Deep Glow -->
+        <div class="absolute top-1/3 -left-40 w-[500px] h-[500px] rounded-full bg-crimson-600/20 blur-3xl"></div>
+        <!-- Bottom Gold Ambient Orb -->
+        <div class="absolute bottom-10 right-1/4 w-[420px] h-[420px] rounded-full bg-gold-500/10 blur-3xl"></div>
+
+        <!-- Subtle Gold Sweeping Corner Curves -->
+        <svg class="absolute top-0 left-0 w-72 h-72 opacity-40" viewBox="0 0 300 300" fill="none">
+            <path d="M-20 180 C 40 60, 140 10, 260 -20" stroke="url(#goldRibbonGrad)" stroke-width="3"/>
+            <path d="M-20 220 C 55 85, 165 25, 290 -15" stroke="url(#goldRibbonGrad)" stroke-width="1.2" stroke-opacity="0.6"/>
+            <defs>
+                <linearGradient id="goldRibbonGrad" x1="0" y1="200" x2="250" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#b38b22" stop-opacity="0"/>
+                    <stop offset="50%" stop-color="#f9e08b" stop-opacity="0.9"/>
+                    <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- =====================================================================
+         1. TOP UTILITY BAR & STICKY GLASSMORPHIC NAVIGATION BAR
+    ====================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 glass-nav transition-all duration-300">
+        <!-- Top Office Info & Live Status Utility Strip -->
+        <div class="border-b border-gold-500/15 bg-crimson-950/75 text-[11px] sm:text-xs text-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-3 sm:gap-5">
+                    <span class="inline-flex items-center gap-1.5 text-gold-200">
+                        <i class="fa-solid fa-location-dot text-gold-400"></i>
+                        <span>Brgy 5, San Francisco, Agusan del Sur 8501</span>
+                    </span>
+                    <span class="hidden md:inline text-gold-500/40">|</span>
+                    <div class="inline-flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-gold-400"></i>
+                        <a href="tel:09077780000" class="hover:text-gold-300 font-medium transition">09077780000</a>
+                        <span class="text-gold-500/60">|</span>
+                        <a href="tel:09764144474" class="hover:text-gold-300 font-medium transition">09764144474</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 ml-auto sm:ml-0">
+                    <span class="hidden sm:inline-flex items-center gap-1.5 text-slate-300">
+                        <i class="fa-regular fa-clock text-gold-400"></i>
+                        <span>MON – FRI | 8:30AM - 5:00PM</span>
+                    </span>
+                    <span id="live-office-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span id="live-office-text">Checking Hours...</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo Lockup -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <!-- Mini Emblem SVG -->
+                    <div class="w-11 h-11 rounded-xl glass-panel flex items-center justify-center border border-gold-400/40 group-hover:border-gold-300 transition shadow-lg">
+                        <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="miniGold" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FFF3B8"/>
+                                    <stop offset="50%" stop-color="#D4AF37"/>
+                                    <stop offset="100%" stop-color="#9E7614"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Column & Scales -->
+                            <rect x="29" y="16" width="6" height="32" rx="1" fill="url(#miniGold)"/>
+                            <rect x="25" y="14" width="14" height="3" rx="1" fill="url(#miniGold)"/>
+                            <circle cx="32" cy="9" r="3" fill="url(#miniGold)"/>
+                            <path d="M12 18C18 13 26 14 32 14C38 14 46 13 52 18" stroke="url(#miniGold)" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M12 18L7 31H17L12 18Z" stroke="url(#miniGold)" stroke-width="1.5"/>
+                            <path d="M6 31C6 34.5 9 36 12 36C15 36 18 34.5 18 31H6Z" fill="url(#miniGold)"/>
+                            <path d="M52 18L47 31H57L52 18Z" stroke="url(#miniGold)" stroke-width="1.5"/>
+                            <path d="M46 31C46 34.5 49 36 52 36C55 36 58 34.5 58 31H46Z" fill="url(#miniGold)"/>
+                            <!-- Open Book Base -->
+                            <path d="M10 49C18 45 26 47 32 50C38 47 46 45 54 49V53C46 49 38 51 32 54C26 51 18 49 10 53V49Z" fill="url(#miniGold)"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-cinzel font-bold text-base sm:text-lg tracking-wide text-gold-metallic leading-tight">
+                            Atty. Alfredo Carmelo
+                        </span>
+                        <span class="text-[10px] sm:text-xs font-semibold tracking-[0.28em] text-slate-200 uppercase">
+                            Law Office
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+                    <a href="#home" class="hover:text-gold-300 transition py-2">Home</a>
+                    <a href="#about" class="hover:text-gold-300 transition py-2">About Counsel</a>
+                    <a href="#practice" class="hover:text-gold-300 transition py-2">Practice Areas</a>
+                    <a href="#results" class="hover:text-gold-300 transition py-2">Case Results</a>
+                    <a href="#estimator" class="hover:text-gold-300 transition py-2">Fee & FAQ</a>
+                    <a href="#contact" class="hover:text-gold-300 transition py-2">Contact</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="openPortalModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-gold-200 border border-gold-500/30 hover:bg-gold-500/15 transition">
+                        <i class="fa-solid fa-shield-halved mr-1.5 text-gold-400"></i>Client Portal
+                    </button>
+                    <a href="#consultation" class="btn-gold px-5 py-2.5 rounded-xl text-xs sm:text-sm tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-gavel"></i> Book Consultation
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl glass-panel text-gold-300 hover:text-white">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Glass Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-panel border-t border-gold-500/20 px-6 py-6 space-y-4">
+            <div class="flex flex-col space-y-3 text-base font-medium text-slate-100">
+                <a href="#home" class="mobile-link py-2 border-b border-white/10 hover:text-gold-300">Home</a>
+                <a href="#about" class="mobile-link py-2 border-b border-white/10 hover:text-gold-300">About Counsel</a>
+                <a href="#practice" class="mobile-link py-2 border-b border-white/10 hover:text-gold-300">Practice Areas</a>
+                <a href="#results" class="mobile-link py-2 border-b border-white/10 hover:text-gold-300">Landmark Case Results</a>
+                <a href="#estimator" class="mobile-link py-2 border-b border-white/10 hover:text-gold-300">Retainer Estimator & FAQ</a>
+                <a href="#contact" class="mobile-link py-2 hover:text-gold-300">Office Location & Contact</a>
+            </div>
+            <div class="glass-card rounded-xl p-3.5 text-xs text-slate-200 space-y-1.5">
+                <div class="font-semibold text-gold-300"><i class="fa-solid fa-location-dot mr-1.5"></i>Brgy 5, San Francisco, Agusan del Sur 8501</div>
+                <div><i class="fa-solid fa-phone mr-1.5 text-gold-400"></i><a href="tel:09077780000" class="underline">09077780000</a> | <a href="tel:09764144474" class="underline">09764144474</a></div>
+                <div><i class="fa-regular fa-clock mr-1.5 text-gold-400"></i>MONDAY TO FRIDAY | 8:30AM - 5:00PM</div>
+            </div>
+            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button onclick="openPortalModal()" class="w-full py-3 rounded-xl text-sm font-semibold text-gold-200 border border-gold-500/40 bg-crimson-950/60">
+                    <i class="fa-solid fa-lock mr-2"></i>Client Case Portal
+                </button>
+                <a href="#consultation" class="mobile-link w-full py-3 rounded-xl btn-gold text-center text-sm">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>Schedule Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. IMMERSIVE HERO SECTION WITH CUSTOM RECREATED EMBLEM
+    ====================================================================== -->
+    <section id="home" class="relative min-h-screen pt-36 pb-20 flex flex-col justify-center z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- Left Column: Firm Brand Title, Motto & CTAs -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <!-- Glassmorphic Floating Prestige Pill -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel border border-gold-400/40 shadow-lg">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                        <span class="text-xs font-bold tracking-[0.22em] text-gold-200 uppercase">
+                            Premier Legal Representation & Advocacy
+                        </span>
+                    </div>
+
+                    <!-- Main Brand Title matching Logo Typography -->
+                    <div class="space-y-2">
+                        <h1 class="font-cinzel font-extrabold text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] leading-[1.08] text-gold-metallic drop-shadow-2xl">
+                            Atty. Alfredo Carmelo
+                        </h1>
+                        <!-- Gold Divider with Central Diamond (from Logo) -->
+                        <div class="flex items-center justify-center lg:justify-start gap-3 py-1">
+                            <div class="h-[2px] w-24 sm:w-36 bg-gradient-to-r from-transparent via-gold-400 to-gold-300"></div>
+                            <div class="w-3 h-3 rotate-45 bg-gradient-to-br from-gold-200 to-gold-600 shadow-[0_0_12px_#f4ca4d]"></div>
+                            <div class="h-[2px] w-24 sm:w-36 bg-gradient-to-l from-transparent via-gold-400 to-gold-300"></div>
+                        </div>
+                        <p class="font-cinzel font-bold text-xl sm:text-2xl lg:text-3xl tracking-[0.35em] text-silver-metallic uppercase">
+                            LAW OFFICE
+                        </p>
+                        <p class="font-playfair italic text-2xl sm:text-3xl text-gold-300 pt-1 tracking-wide">
+                            “Justice. Integrity. Service.”
+                        </p>
+                    </div>
+
+                    <p class="text-slate-200/90 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Steadfast courtroom advocacy, strategic corporate counsel, and unwavering protection of your constitutional and property rights. We deliver decisive legal solutions built upon decades of ethical excellence.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#consultation" class="btn-gold w-full sm:w-auto px-8 py-4 rounded-2xl text-base flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-scale-balanced text-lg"></i>
+                            <span>Request Case Evaluation</span>
+                        </a>
+                        <a href="#practice" class="w-full sm:w-auto px-8 py-4 rounded-2xl glass-card text-gold-100 hover:text-white font-semibold text-base flex items-center justify-center gap-2.5 border border-gold-400/35">
+                            <span>Explore Practice Areas</span>
+                            <i class="fa-solid fa-arrow-right text-gold-400 text-sm"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust Micro-Badges -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-slate-300">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-gold-400"></i>
+                            <span>Brgy 5, San Francisco, Agusan del Sur 8501</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-gold-400"></i>
+                            <span>Strict Attorney-Client Confidentiality</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-clock text-gold-400"></i>
+                            <span>Mon–Fri | 8:30AM – 5:00PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Custom High-Detail SVG Coat of Arms Emblem inside Frosted Glass Shrine -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md glass-panel rounded-3xl p-6 sm:p-8 border border-gold-400/40 shadow-[0_25px_70px_rgba(0,0,0,0.85)] animate-float">
+                        <!-- Inner Golden Aura Glow -->
+                        <div class="absolute inset-4 rounded-2xl bg-gradient-to-b from-amber-500/20 via-crimson-800/30 to-transparent pointer-events-none"></div>
+                        
+                        <!-- Custom SVG Recreating the Exact Firm Crest (Scales, Fluted Pillar, Laurel Wreaths, Open Law Book & Mahogany/Gold Gavel) -->
+                        <svg viewBox="0 0 500 420" class="w-full h-auto relative z-10 drop-shadow-[0_12px_24px_rgba(0,0,0,0.85)]" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <!-- Rich Metallic Gold Gradients -->
+                                <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FFF7CC"/>
+                                    <stop offset="30%" stop-color="#F6CE55"/>
+                                    <stop offset="65%" stop-color="#C99A22"/>
+                                    <stop offset="100%" stop-color="#87600D"/>
+                                </linearGradient>
+                                <linearGradient id="crestGoldVert" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#FFF3B0"/>
+                                    <stop offset="50%" stop-color="#D4AF37"/>
+                                    <stop offset="100%" stop-color="#7D580B"/>
+                                </linearGradient>
+                                <!-- Deep Mahogany Wood Gradient for Gavel -->
+                                <linearGradient id="mahogany" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#6E1D14"/>
+                                    <stop offset="45%" stop-color="#3B0B07"/>
+                                    <stop offset="100%" stop-color="#1A0302"/>
+                                </linearGradient>
+                                <!-- Parchment Book Pages Gradient -->
+                                <linearGradient id="parchment" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#FFFDF5"/>
+                                    <stop offset="75%" stop-color="#F2DFB3"/>
+                                    <stop offset="100%" stop-color="#C9A255"/>
+                                </linearGradient>
+                                <!-- Radiant Backlight -->
+                                <radialGradient id="sunGlow" cx="50%" cy="55%" r="45%">
+                                    <stop offset="0%" stop-color="#F9E08B" stop-opacity="0.55"/>
+                                    <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.12"/>
+                                    <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+
+                            <!-- Warm Golden Backlight behind Gavel & Scales -->
+                            <circle cx="250" cy="220" r="175" fill="url(#sunGlow)"/>
+
+                            <!-- Left Laurel Wreath -->
+                            <g fill="url(#crestGold)">
+                                <path d="M135 280 C95 235, 85 160, 125 90 C115 155, 120 225, 155 275 Z" opacity="0.85"/>
+                                <!-- Laurel Leaves Left -->
+                                <ellipse cx="115" cy="255" rx="16" ry="6" transform="rotate(-35 115 255)"/>
+                                <ellipse cx="102" cy="228" rx="17" ry="6" transform="rotate(-20 102 228)"/>
+                                <ellipse cx="95" cy="198" rx="17" ry="6" transform="rotate(-5 95 198)"/>
+                                <ellipse cx="96" cy="168" rx="17" ry="6" transform="rotate(12 96 168)"/>
+                                <ellipse cx="104" cy="138" rx="16" ry="6" transform="rotate(28 104 138)"/>
+                                <ellipse cx="118" cy="112" rx="15" ry="5.5" transform="rotate(42 118 112)"/>
+                                <ellipse cx="136" cy="90" rx="13" ry="5" transform="rotate(55 136 90)"/>
+                                <!-- Inner Left Leaves -->
+                                <ellipse cx="136" cy="242" rx="14" ry="5" transform="rotate(-65 136 242)"/>
+                                <ellipse cx="126" cy="212" rx="15" ry="5" transform="rotate(-55 126 212)"/>
+                                <ellipse cx="121" cy="182" rx="15" ry="5" transform="rotate(-40 121 182)"/>
+                                <ellipse cx="122" cy="152" rx="14" ry="5" transform="rotate(-25 122 152)"/>
+                                <ellipse cx="130" cy="124" rx="13" ry="4.5" transform="rotate(-10 130 124)"/>
+                            </g>
+
+                            <!-- Right Laurel Wreath -->
+                            <g fill="url(#crestGold)">
+                                <path d="M365 280 C405 235, 415 160, 375 90 C385 155, 380 225, 345 275 Z" opacity="0.85"/>
+                                <ellipse cx="385" cy="255" rx="16" ry="6" transform="rotate(35 385 255)"/>
+                                <ellipse cx="398" cy="228" rx="17" ry="6" transform="rotate(20 398 228)"/>
+                                <ellipse cx="405" cy="198" rx="17" ry="6" transform="rotate(5 405 198)"/>
+                                <ellipse cx="404" cy="168" rx="17" ry="6" transform="rotate(-12 404 168)"/>
+                                <ellipse cx="396" cy="138" rx="16" ry="6" transform="rotate(-28 396 138)"/>
+                                <ellipse cx="382" cy="112" rx="15" ry="5.5" transform="rotate(-42 382 112)"/>
+                                <ellipse cx="364" cy="90" rx="13" ry="5" transform="rotate(-55 364 90)"/>
+                                <!-- Inner Right Leaves -->
+                                <ellipse cx="364" cy="242" rx="14" ry="5" transform="rotate(65 364 242)"/>
+                                <ellipse cx="374" cy="212" rx="15" ry="5" transform="rotate(55 374 212)"/>
+                                <ellipse cx="379" cy="182" rx="15" ry="5" transform="rotate(40 379 182)"/>
+                                <ellipse cx="378" cy="152" rx="14" ry="5" transform="rotate(25 378 152)"/>
+                                <ellipse cx="370" cy="124" rx="13" ry="4.5" transform="rotate(10 370 124)"/>
+                            </g>
+
+                            <!-- Central Fluted Classical Column -->
+                            <g>
+                                <!-- Finial Top -->
+                                <path d="M250 32 L262 50 L255 56 L255 72 L245 72 L245 56 L238 50 Z" fill="url(#crestGold)"/>
+                                <!-- Capital -->
+                                <rect x="220" y="96" width="60" height="8" rx="2" fill="url(#crestGold)"/>
+                                <rect x="225" y="104" width="50" height="6" rx="1" fill="url(#crestGoldVert)"/>
+                                <!-- Fluted Shaft -->
+                                <rect x="230" y="110" width="40" height="145" fill="url(#crestGold)"/>
+                                <line x1="238" y1="112" x2="238" y2="253" stroke="#6E4E09" stroke-width="2.5"/>
+                                <line x1="246" y1="112" x2="246" y2="253" stroke="#6E4E09" stroke-width="2.5"/>
+                                <line x1="254" y1="112" x2="254" y2="253" stroke="#6E4E09" stroke-width="2.5"/>
+                                <line x1="262" y1="112" x2="262" y2="253" stroke="#6E4E09" stroke-width="2.5"/>
+                            </g>
+
+                            <!-- Balance Beam & Scales of Justice -->
+                            <g>
+                                <!-- Ornate Crossbar -->
+                                <path d="M162 88 C185 102, 215 70, 250 76 C285 70, 315 102, 338 88 C332 103, 305 104, 250 88 C195 104, 168 103, 162 88 Z" fill="url(#crestGold)"/>
+                                <circle cx="250" cy="80" r="8" fill="url(#crestGold)"/>
+
+                                <!-- Left Scale Chains & Pan -->
+                                <line x1="168" y1="95" x2="140" y2="188" stroke="#F6CE55" stroke-width="2"/>
+                                <line x1="168" y1="95" x2="196" y2="188" stroke="#F6CE55" stroke-width="2"/>
+                                <line x1="168" y1="95" x2="168" y2="188" stroke="#FFF3B0" stroke-width="1.5"/>
+                                <path d="M135 188 L201 188 C196 208, 140 208, 135 188 Z" fill="url(#crestGold)"/>
+
+                                <!-- Right Scale Chains & Pan -->
+                                <line x1="332" y1="95" x2="304" y2="188" stroke="#F6CE55" stroke-width="2"/>
+                                <line x1="332" y1="95" x2="360" y2="188" stroke="#F6CE55" stroke-width="2"/>
+                                <line x1="332" y1="95" x2="332" y2="188" stroke="#FFF3B0" stroke-width="1.5"/>
+                                <path d="M299 188 L365 188 C360 208, 304 208, 299 188 Z" fill="url(#crestGold)"/>
+                            </g>
+
+                            <!-- Open Law Book -->
+                            <g>
+                                <!-- Gold Cover Base -->
+                                <path d="M62 342 L250 352 L438 342 L432 348 L250 358 L68 348 Z" fill="url(#crestGold)"/>
+                                <!-- Left Pages -->
+                                <path d="M72 340 C125 285, 195 270, 250 302 L250 346 C195 322, 130 326, 72 340 Z" fill="url(#parchment)" stroke="#C99A22" stroke-width="1.5"/>
+                                <!-- Right Pages -->
+                                <path d="M428 340 C375 285, 305 270, 250 302 L250 346 C305 322, 370 326, 428 340 Z" fill="url(#parchment)" stroke="#C99A22" stroke-width="1.5"/>
+                                <!-- Page Crease Lines -->
+                                <path d="M92 332 C140 296, 195 286, 245 310" stroke="#B38B22" stroke-width="1" fill="none" opacity="0.6"/>
+                                <path d="M408 332 C360 296, 305 286, 255 310" stroke="#B38B22" stroke-width="1" fill="none" opacity="0.6"/>
+                            </g>
+
+                            <!-- Sound Block & Tilted Mahogany/Gold Gavel -->
+                            <g>
+                                <!-- Sound Block -->
+                                <ellipse cx="250" cy="336" rx="64" ry="11" fill="url(#mahogany)" stroke="#D4AF37" stroke-width="1.5"/>
+                                <path d="M186 324 L314 324 L314 336 C314 343, 186 343, 186 336 Z" fill="url(#mahogany)"/>
+                                <ellipse cx="250" cy="324" rx="64" ry="10" fill="#54120B" stroke="#F6CE55" stroke-width="1.2"/>
+                                <ellipse cx="250" cy="316" rx="50" ry="7" fill="url(#mahogany)" stroke="#D4AF37" stroke-width="1"/>
+
+                                <!-- Tilted Gavel Group -->
+                                <g transform="rotate(22 255 245)">
+                                    <!-- Wooden Handle -->
+                                    <rect x="275" y="238" width="128" height="14" rx="6" fill="url(#mahogany)" stroke="#8A6614" stroke-width="1"/>
+                                    <ellipse cx="403" cy="245" rx="6" ry="8" fill="url(#crestGold)"/>
+                                    <!-- Gavel Head -->
+                                    <rect x="218" y="206" width="58" height="78" rx="10" fill="url(#mahogany)" stroke="#D4AF37" stroke-width="1.5"/>
+                                    <!-- Center Gold Band on Gavel -->
+                                    <rect x="216" y="232" width="62" height="26" rx="3" fill="url(#crestGold)"/>
+                                    <!-- Top & Bottom Gavel Caps -->
+                                    <rect x="223" y="198" width="48" height="10" rx="5" fill="url(#mahogany)" stroke="#F6CE55" stroke-width="1"/>
+                                    <rect x="223" y="282" width="48" height="10" rx="5" fill="url(#mahogany)" stroke="#F6CE55" stroke-width="1"/>
+                                </g>
+                            </g>
+                        </svg>
+
+                        <!-- Caption inside Crest Card -->
+                        <div class="text-center mt-2 pt-4 border-t border-gold-500/25 relative z-10">
+                            <p class="font-cinzel text-sm font-bold tracking-[0.2em] text-gold-300 uppercase">
+                                Atty. Carmelo Law Office
+                            </p>
+                            <p class="text-xs text-slate-300 mt-1">
+                                Brgy 5, San Francisco, Agusan del Sur 8501
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Glassmorphic Key Metrics Bar -->
+            <div class="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 reveal">
+                <div class="glass-card rounded-2xl p-5 sm:p-6 text-center">
+                    <div class="text-gold-400 text-xl mb-1"><i class="fa-solid fa-landmark"></i></div>
+                    <div class="font-cinzel font-bold text-2xl sm:text-3xl text-gold-metallic counter" data-target="25">25+</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Years of Legal Mastery</div>
+                </div>
+                <div class="glass-card rounded-2xl p-5 sm:p-6 text-center">
+                    <div class="text-gold-400 text-xl mb-1"><i class="fa-solid fa-trophy"></i></div>
+                    <div class="font-cinzel font-bold text-2xl sm:text-3xl text-gold-metallic">96.4%</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Favorable Case Resolutions</div>
+                </div>
+                <div class="glass-card rounded-2xl p-5 sm:p-6 text-center">
+                    <div class="text-gold-400 text-xl mb-1"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="font-cinzel font-bold text-2xl sm:text-3xl text-gold-metallic">1,450+</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Cases Litigated & Settled</div>
+                </div>
+                <div class="glass-card rounded-2xl p-5 sm:p-6 text-center">
+                    <div class="text-gold-400 text-xl mb-1"><i class="fa-solid fa-clock"></i></div>
+                    <div class="font-cinzel font-bold text-xl sm:text-2xl text-gold-metallic">8:30AM–5PM</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Monday to Friday Chambers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. ABOUT THE FIRM & PRINCIPAL ATTORNEY PROFILE
+    ====================================================================== -->
+    <section id="about" class="py-20 sm:py-28 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Asymmetric Glass Profile Card -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="glass-panel rounded-3xl p-6 sm:p-8 relative border border-gold-400/35">
+                        <!-- Decorative Corner Accents -->
+                        <div class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-gold-400 rounded-tl-lg"></div>
+                        <div class="absolute bottom-3 right-3 w-6 h-6 border-b-2 border-r-2 border-gold-400 rounded-br-lg"></div>
+
+                        <!-- Stylized Executive Portrait Frame -->
+                        <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-crimson-800 via-crimson-950 to-black border border-gold-500/30 aspect-[4/5] flex flex-col justify-end p-6">
+                            <!-- Architectural Law Pillars Backdrop SVG -->
+                            <svg class="absolute inset-0 w-full h-full opacity-20" viewBox="0 0 400 500" fill="none">
+                                <rect x="40" y="40" width="35" height="420" fill="#D4AF37"/>
+                                <rect x="110" y="40" width="35" height="420" fill="#D4AF37"/>
+                                <rect x="255" y="40" width="35" height="420" fill="#D4AF37"/>
+                                <rect x="325" y="40" width="35" height="420" fill="#D4AF37"/>
+                                <polygon points="20,40 200,5 380,40" fill="#F9E08B"/>
+                            </svg>
+
+                            <!-- Executive Monogram Avatar -->
+                            <div class="relative z-10 my-auto flex flex-col items-center text-center">
+                                <div class="w-32 h-32 rounded-full glass-panel border-2 border-gold-400 flex items-center justify-center shadow-[0_0_40px_rgba(212,175,55,0.3)] mb-4">
+                                    <span class="font-cinzel font-bold text-4xl text-gold-metallic">AC</span>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-200 text-xs font-semibold tracking-wider uppercase">
+                                    Founder & Managing Counsel
+                                </span>
+                            </div>
+
+                            <!-- Bottom Glass Nameplate -->
+                            <div class="relative z-10 glass-panel rounded-xl p-4 text-center border border-gold-400/30">
+                                <h3 class="font-cinzel font-bold text-xl text-gold-metallic">Atty. Alfredo Carmelo</h3>
+                                <p class="text-xs text-slate-300 tracking-widest uppercase mt-0.5">Juris Doctor &bull; Senior Trial Litigator</p>
+                            </div>
+                        </div>
+
+                        <!-- Credentials List -->
+                        <div class="mt-6 space-y-3 text-sm">
+                            <div class="flex items-center gap-3 text-slate-200">
+                                <span class="w-8 h-8 rounded-lg bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </span>
+                                <span>Juris Doctor (With Honors) &bull; Master of Laws (LL.M.)</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-slate-200">
+                                <span class="w-8 h-8 rounded-lg bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                    <i class="fa-solid fa-gavel"></i>
+                                </span>
+                                <span>Admitted to Practice Before All Trial & Appellate Courts</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-slate-200">
+                                <span class="w-8 h-8 rounded-lg bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                    <i class="fa-solid fa-award"></i>
+                                </span>
+                                <span>Lifetime Member, Integrated Bar & Legal Aid Council</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Firm Philosophy & Three Pillars (Justice, Integrity, Service) -->
+                <div class="lg:col-span-7 space-y-6 reveal">
+                    <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold tracking-[0.25em] uppercase">
+                        <span class="w-8 h-[1px] bg-gold-400"></span>
+                        <span>About The Law Office</span>
+                    </div>
+
+                    <h2 class="font-cinzel font-bold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">
+                        Commanding Advocacy Anchored in <span class="text-gold-metallic">Timeless Principle</span>
+                    </h2>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                        Founded by <strong class="text-gold-200 font-semibold">Atty. Alfredo Carmelo</strong>, our firm stands as a bastion of fearless legal defense and meticulous counsel. Whether navigating high-stakes criminal trials, complex commercial disputes, or sensitive family and estate matters, we craft bespoke legal strategies tailored to safeguard our clients' liberty, legacy, and enterprise.
+                    </p>
+
+                    <p class="text-slate-300/90 text-base leading-relaxed">
+                        Every case entrusted to <span class="text-white font-medium">Atty. Alfredo Carmelo LAW OFFICE</span> receives direct senior-counsel attention, exhaustive evidentiary preparation, and transparent communication from initial consultation through final judgment.
+                    </p>
+
+                    <!-- The Three Core Pillars Cards -->
+                    <div class="grid sm:grid-cols-3 gap-4 pt-4">
+                        <div class="glass-card rounded-2xl p-5 border-t-2 border-t-gold-400">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400/25 to-crimson-800/40 flex items-center justify-center text-gold-300 mb-3">
+                                <i class="fa-solid fa-scale-balanced text-lg"></i>
+                            </div>
+                            <h3 class="font-cinzel font-bold text-lg text-gold-metallic mb-1">Justice</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Relentless pursuit of truth, due process, and equitable outcomes in every courtroom battle.
+                            </p>
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-5 border-t-2 border-t-gold-400">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400/25 to-crimson-800/40 flex items-center justify-center text-gold-300 mb-3">
+                                <i class="fa-solid fa-shield-halved text-lg"></i>
+                            </div>
+                            <h3 class="font-cinzel font-bold text-lg text-gold-metallic mb-1">Integrity</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Uncompromising ethical standards, candid legal assessments, and ironclad client confidentiality.
+                            </p>
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-5 border-t-2 border-t-gold-400">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400/25 to-crimson-800/40 flex items-center justify-center text-gold-300 mb-3">
+                                <i class="fa-solid fa-handshake-angle text-lg"></i>
+                            </div>
+                            <h3 class="font-cinzel font-bold text-lg text-gold-metallic mb-1">Service</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Responsive, compassionate, and tireless dedication to protecting our clients' peace of mind.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. INTERACTIVE PRACTICE AREAS GRID (WITH DETAIL MODAL)
+    ====================================================================== -->
+    <section id="practice" class="py-20 sm:py-28 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12 reveal">
+                <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold tracking-[0.25em] uppercase">
+                    <span class="w-6 h-[1px] bg-gold-400"></span>
+                    <span>Areas of Legal Mastery</span>
+                    <span class="w-6 h-[1px] bg-gold-400"></span>
+                </div>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-4xl lg:text-5xl text-white">
+                    Comprehensive <span class="text-gold-metallic">Practice Areas</span>
+                </h2>
+                <p class="text-slate-300 text-base">
+                    Select any legal discipline below to examine our scope of representation, strategic litigation process, and direct advisory options.
+                </p>
+
+                <!-- Interactive Category Filter Pills -->
+                <div class="flex flex-wrap justify-center gap-2.5 pt-4" id="practice-filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-gold-500 text-crimson-950 shadow-md transition">
+                        All Disciplines
+                    </button>
+                    <button data-filter="litigation" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-panel text-slate-200 hover:border-gold-400 transition">
+                        Trial & Litigation
+                    </button>
+                    <button data-filter="corporate" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-panel text-slate-200 hover:border-gold-400 transition">
+                        Corporate & Property
+                    </button>
+                    <button data-filter="personal" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-panel text-slate-200 hover:border-gold-400 transition">
+                        Family & Labor
+                    </button>
+                </div>
+            </div>
+
+            <!-- Practice Areas Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 reveal" id="practice-grid">
+                <!-- Card 1: Criminal Defense -->
+                <div data-category="litigation" onclick="openPracticeModal('criminal')" class="practice-item glass-card rounded-3xl p-7 cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-700 to-crimson-950 border border-gold-400/40 flex items-center justify-center text-gold-300 group-hover:scale-110 transition">
+                                <i class="fa-solid fa-handcuffs text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-cinzel font-bold text-gold-400/70">01</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white group-hover:text-gold-300 transition mb-3">
+                            Criminal Defense & Trial Advocacy
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            Aggressive constitutional defense from custodial investigation, bail hearings, and preliminary inquiries to full trial and appellate representation.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-300">
+                        <span>Inspect Scope & Process</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition"></i>
+                    </div>
+                </div>
+
+                <!-- Card 2: Civil & Commercial Litigation -->
+                <div data-category="litigation" onclick="openPracticeModal('civil')" class="practice-item glass-card rounded-3xl p-7 cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-700 to-crimson-950 border border-gold-400/40 flex items-center justify-center text-gold-300 group-hover:scale-110 transition">
+                                <i class="fa-solid fa-scale-unbalanced text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-cinzel font-bold text-gold-400/70">02</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white group-hover:text-gold-300 transition mb-3">
+                            Civil & Commercial Litigation
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            Resolution of breach of contract claims, tort & damages actions, injunctions, debt recovery, and complex multi-party disputes.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-300">
+                        <span>Inspect Scope & Process</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition"></i>
+                    </div>
+                </div>
+
+                <!-- Card 3: Corporate & Business Law -->
+                <div data-category="corporate" onclick="openPracticeModal('corporate')" class="practice-item glass-card rounded-3xl p-7 cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-700 to-crimson-950 border border-gold-400/40 flex items-center justify-center text-gold-300 group-hover:scale-110 transition">
+                                <i class="fa-solid fa-building-columns text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-cinzel font-bold text-gold-400/70">03</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white group-hover:text-gold-300 transition mb-3">
+                            Corporate & Business Law
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            End-to-end corporate structuring, regulatory compliance, mergers & acquisitions, contract drafting, and ongoing corporate retainer counsel.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-300">
+                        <span>Inspect Scope & Process</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition"></i>
+                    </div>
+                </div>
+
+                <!-- Card 4: Real Estate & Property Disputes -->
+                <div data-category="corporate" onclick="openPracticeModal('realestate')" class="practice-item glass-card rounded-3xl p-7 cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-700 to-crimson-950 border border-gold-400/40 flex items-center justify-center text-gold-300 group-hover:scale-110 transition">
+                                <i class="fa-solid fa-landmark-dome text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-cinzel font-bold text-gold-400/70">04</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white group-hover:text-gold-300 transition mb-3">
+                            Real Estate & Land Disputes
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            Land title verification, quiet title actions, boundary & ejectment litigation, deed conveyancing, and commercial lease negotiations.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-300">
+                        <span>Inspect Scope & Process</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition"></i>
+                    </div>
+                </div>
+
+                <!-- Card 5: Family & Estate Law -->
+                <div data-category="personal" onclick="openPracticeModal('family')" class="practice-item glass-card rounded-3xl p-7 cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-700 to-crimson-950 border border-gold-400/40 flex items-center justify-center text-gold-300 group-hover:scale-110 transition">
+                                <i class="fa-solid fa-scroll text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-cinzel font-bold text-gold-400/70">05</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white group-hover:text-gold-300 transition mb-3">
+                            Family, Succession & Estate Law
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            Discreet representation in marriage nullity, child custody, adoption, last wills & testaments, probate, and extrajudicial estate settlement.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-300">
+                        <span>Inspect Scope & Process</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition"></i>
+                    </div>
+                </div>
+
+                <!-- Card 6: Labor & Employment Law -->
+                <div data-category="personal" onclick="openPracticeModal('labor')" class="practice-item glass-card rounded-3xl p-7 cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-700 to-crimson-950 border border-gold-400/40 flex items-center justify-center text-gold-300 group-hover:scale-110 transition">
+                                <i class="fa-solid fa-users-gear text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-cinzel font-bold text-gold-400/70">06</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white group-hover:text-gold-300 transition mb-3">
+                            Labor & Employment Advocacy
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            Representation before labor tribunals, illegal dismissal defense, executive employment contracts, and workplace compliance audits.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-300">
+                        <span>Inspect Scope & Process</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. LANDMARK CASE RESULTS & CLIENT TESTIMONIALS
+    ====================================================================== -->
+    <section id="results" class="py-20 sm:py-28 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                <div class="space-y-3">
+                    <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold tracking-[0.25em] uppercase">
+                        <span class="w-8 h-[1px] bg-gold-400"></span>
+                        <span>Proven Courtroom Track Record</span>
+                    </div>
+                    <h2 class="font-cinzel font-bold text-3xl sm:text-4xl lg:text-5xl text-white">
+                        Landmark <span class="text-gold-metallic">Case Victories</span>
+                    </h2>
+                </div>
+                <p class="text-slate-300 text-sm max-w-md">
+                    *Representative matters handled by our chambers. Client identities are anonymized where required by privilege.
+                </p>
+            </div>
+
+            <!-- Case Results Glass Cards -->
+            <div class="grid md:grid-cols-3 gap-6 mb-20 reveal">
+                <div class="glass-card rounded-3xl p-7 border-l-4 border-l-gold-400">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-300 border border-gold-400/30">
+                            ACQUITTAL &bull; CRIMINAL
+                        </span>
+                        <i class="fa-solid fa-gavel text-gold-400/60"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-xl text-white mb-2">
+                        Full Acquittal in High-Profile Estafa & Syndicated Fraud Indictment
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                        Successfully dismantled circumstantial prosecution evidence through forensic accounting cross-examination, securing a complete dismissal and exoneration.
+                    </p>
+                    <div class="text-xs text-gold-300 font-semibold">
+                        Outcome: Complete Dismissal & Record Clearance
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl p-7 border-l-4 border-l-gold-400">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-300 border border-gold-400/30">
+                            PROPERTY &bull; LAND TITLE
+                        </span>
+                        <i class="fa-solid fa-landmark text-gold-400/60"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-xl text-white mb-2">
+                        Recovery of 14-Hectare Commercial & Agricultural Estate
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                        Nullified fraudulent overlapping Torrens titles and secured a writ of possession for rightful heirs after multi-year regional trial litigation.
+                    </p>
+                    <div class="text-xs text-gold-300 font-semibold">
+                        Outcome: Title Restored + Exemplary Damages Awarded
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl p-7 border-l-4 border-l-gold-400">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-300 border border-gold-400/30">
+                            CORPORATE &bull; ARBITRATION
+                        </span>
+                        <i class="fa-solid fa-briefcase text-gold-400/60"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-xl text-white mb-2">
+                        ₱85M Commercial Construction Breach Settlement
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                        Represented a regional infrastructure developer in contractual arbitration, recovering full retention funds and liquidated delay damages.
+                    </p>
+                    <div class="text-xs text-gold-300 font-semibold">
+                        Outcome: 94% Claim Recovery Without Prolonged Appeal
+                    </div>
+                </div>
+            </div>
+
+            <!-- Client Testimonials Glass Panel -->
+            <div class="glass-panel rounded-3xl p-8 sm:p-10 border border-gold-400/30 reveal">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase">Client Endorsements</span>
+                    <h3 class="font-cinzel font-bold text-2xl sm:text-3xl text-white mt-2">
+                        Voices of Those We Have Defended
+                    </h3>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="flex text-gold-400 text-xs gap-1 mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="font-playfair italic text-slate-200 text-sm leading-relaxed mb-5">
+                            “When our family faced an unjust property dispute that threatened decades of hard work, Atty. Alfredo Carmelo stood beside us with unmatched brilliance and compassion. We won decisively.”
+                        </p>
+                        <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+                            <div class="w-9 h-9 rounded-full bg-gold-500/20 border border-gold-400/40 flex items-center justify-center font-cinzel font-bold text-xs text-gold-300">RM</div>
+                            <div>
+                                <div class="text-sm font-semibold text-white">Rafael Mendoza</div>
+                                <div class="text-xs text-slate-400">Real Estate Developer</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="flex text-gold-400 text-xs gap-1 mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="font-playfair italic text-slate-200 text-sm leading-relaxed mb-5">
+                            “Atty. Carmelo's command of courtroom procedure is extraordinary. He prepared every witness and document to perfection. True to their motto, they embody Justice, Integrity, and Service.”
+                        </p>
+                        <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+                            <div class="w-9 h-9 rounded-full bg-gold-500/20 border border-gold-400/40 flex items-center justify-center font-cinzel font-bold text-xs text-gold-300">EV</div>
+                            <div>
+                                <div class="text-sm font-semibold text-white">Dra. Elena Villareal</div>
+                                <div class="text-xs text-slate-400">Medical Director</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="flex text-gold-400 text-xs gap-1 mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="font-playfair italic text-slate-200 text-sm leading-relaxed mb-5">
+                            “Having Atty. Alfredo Carmelo Law Office as our corporate retainer counsel transformed how we structure contracts and handle labor compliance. Responsive, sharp, and deeply trustworthy.”
+                        </p>
+                        <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+                            <div class="w-9 h-9 rounded-full bg-gold-500/20 border border-gold-400/40 flex items-center justify-center font-cinzel font-bold text-xs text-gold-300">CS</div>
+                            <div>
+                                <div class="text-sm font-semibold text-white">Carlos Soriano</div>
+                                <div class="text-xs text-slate-400">CEO, Mindanao Logistics Corp.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. INTERACTIVE CONSULTATION & CASE EVALUATION SCHEDULER
+    ====================================================================== -->
+    <section id="consultation" class="py-20 sm:py-28 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 lg:p-12 border border-gold-400/40 shadow-2xl reveal">
+                <div class="grid lg:grid-cols-12 gap-10">
+                    
+                    <!-- Left Briefing Column -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold tracking-[0.25em] uppercase">
+                            <span class="w-6 h-[1px] bg-gold-400"></span>
+                            <span>Confidential Intake</span>
+                        </div>
+                        <h2 class="font-cinzel font-bold text-3xl sm:text-4xl text-white leading-tight">
+                            Schedule Your <span class="text-gold-metallic">Legal Consultation</span>
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            Submit your case details securely below or call our chambers directly. All disclosures are protected under strict pre-engagement confidentiality protocols.
+                        </p>
+
+                        <!-- Official Transcribed Office Contact, Hours & Address Card -->
+                        <div class="glass-card rounded-2xl p-5 border border-gold-400/40 space-y-3.5">
+                            <div class="flex items-center justify-between border-b border-white/10 pb-2.5">
+                                <span class="font-cinzel font-bold text-sm text-gold-metallic tracking-wider">ATTY. CARMELO LAW OFFICE</span>
+                                <span id="form-office-status" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                                    Open Now
+                                </span>
+                            </div>
+                            <div class="space-y-2.5 text-xs sm:text-sm text-slate-200">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-phone text-gold-400 mt-1"></i>
+                                    <div>
+                                        <div class="text-[11px] uppercase tracking-wider text-slate-400">Direct Contact Numbers</div>
+                                        <div class="font-semibold text-white flex flex-wrap items-center gap-2 mt-0.5">
+                                            <a href="tel:09077780000" class="hover:text-gold-300 transition">09077780000</a>
+                                            <span class="text-gold-500">|</span>
+                                            <a href="tel:09764144474" class="hover:text-gold-300 transition">09764144474</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-clock text-gold-400 mt-1"></i>
+                                    <div>
+                                        <div class="text-[11px] uppercase tracking-wider text-slate-400">Office Hours</div>
+                                        <div class="font-semibold text-gold-200 mt-0.5">MONDAY TO FRIDAY | 8:30AM - 5:00PM</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot text-gold-400 mt-1"></i>
+                                    <div>
+                                        <div class="text-[11px] uppercase tracking-wider text-slate-400">Chambers Address</div>
+                                        <div class="font-medium text-white mt-0.5">Brgy 5, San Francisco, Agusan del Sur 8501</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Consultation Mode Cards -->
+                        <div class="space-y-3 pt-1">
+                            <div class="glass-card rounded-2xl p-4 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white text-sm">In-Chambers Executive Conference</h4>
+                                    <p class="text-xs text-slate-300 mt-0.5">Private face-to-face review at Brgy 5, San Francisco, Agusan del Sur 8501.</p>
+                                </div>
+                            </div>
+
+                            <div class="glass-card rounded-2xl p-4 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-video"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white text-sm">Encrypted Virtual Video Counsel</h4>
+                                    <p class="text-xs text-slate-300 mt-0.5">Ideal for overseas clients, corporate executives, or remote consultations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Interactive Booking Form -->
+                    <div class="lg:col-span-7">
+                        <form id="consultation-form" class="glass-card rounded-2xl p-6 sm:p-8 space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Full Name *</label>
+                                    <input type="text" id="client-name" required placeholder="e.g., Juan Dela Cruz" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Mobile / WhatsApp Number *</label>
+                                    <input type="tel" id="client-phone" required placeholder="+63 917 000 0000" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Email Address *</label>
+                                    <input type="email" id="client-email" required placeholder="client@domain.com" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Practice Area *</label>
+                                    <select id="client-practice" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                        <option value="Criminal Defense & Trial Advocacy">Criminal Defense & Trial Advocacy</option>
+                                        <option value="Civil & Commercial Litigation">Civil & Commercial Litigation</option>
+                                        <option value="Corporate & Business Law">Corporate & Business Law</option>
+                                        <option value="Real Estate & Land Disputes">Real Estate & Land Disputes</option>
+                                        <option value="Family, Succession & Estate Law">Family, Succession & Estate Law</option>
+                                        <option value="Labor & Employment Advocacy">Labor & Employment Advocacy</option>
+                                        <option value="Notarial & Contract Review">Notarial & Contract Review</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Consultation Type</label>
+                                    <select id="client-mode" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                        <option value="In-Office Conference (Brgy 5, San Francisco)">In-Office Conference</option>
+                                        <option value="Virtual Video Call">Virtual Video Call</option>
+                                        <option value="Urgent Inquest / Bail">Urgent Inquest / Bail</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Preferred Weekday *</label>
+                                    <input type="date" id="client-date" required class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Preferred Time (8:30AM–5PM)</label>
+                                    <select id="client-time" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                        <option value="08:30 AM">08:30 AM (Morning Opening)</option>
+                                        <option value="10:00 AM">10:00 AM (Mid-Morning)</option>
+                                        <option value="01:30 PM">01:30 PM (Early Afternoon)</option>
+                                        <option value="03:30 PM">03:30 PM (Late Afternoon)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gold-200 uppercase tracking-wider mb-2">Brief Summary of Legal Matter *</label>
+                                <textarea id="client-summary" rows="3" required placeholder="Please summarize the key facts, opposing parties (for conflict check), and any upcoming court dates..." class="w-full px-4 py-3 rounded-xl glass-input text-sm"></textarea>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <input type="checkbox" id="consent-check" required class="mt-1 accent-gold-500 rounded">
+                                <label for="consent-check" class="text-xs text-slate-300 leading-relaxed">
+                                    I understand that submitting this inquiry enables a conflict-of-interest check and confidential preliminary review by Atty. Alfredo Carmelo LAW OFFICE.
+                                </label>
+                            </div>
+
+                            <button type="submit" class="w-full btn-gold py-4 rounded-xl text-sm sm:text-base flex items-center justify-center gap-2.5">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Confirm Confidential Appointment Request</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. INTERACTIVE LEGAL FEE ESTIMATOR & FAQ ACCORDION
+    ====================================================================== -->
+    <section id="estimator" class="py-20 sm:py-24 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Left: Interactive Engagement & Fee Guide Estimator -->
+                <div class="lg:col-span-5 glass-panel rounded-3xl p-7 border border-gold-400/30 reveal">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-300 flex items-center justify-center">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-cinzel font-bold text-xl text-white">Engagement Estimator</h3>
+                            <p class="text-xs text-slate-300">Transparent preliminary fee structure guide</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 mt-6">
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-200 uppercase mb-2">Service Tier</label>
+                            <select id="est-service" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                <option value="consult">Initial Executive Case Evaluation (1 Hour)</option>
+                                <option value="notarial">Contract Drafting / Deed & Notarial Package</option>
+                                <option value="retainer">Monthly Corporate Legal Retainer</option>
+                                <option value="litigation">Full Courtroom Litigation Acceptance</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gold-200 uppercase mb-2">Matter Complexity</label>
+                            <select id="est-complexity" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                                <option value="1">Standard / Straightforward</option>
+                                <option value="1.5">Moderate / Multi-Document</option>
+                                <option value="2.2">Complex / High-Stakes Litigation</option>
+                            </select>
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-5 mt-4 border border-gold-400/35 text-center">
+                            <span class="text-xs uppercase tracking-widest text-slate-300">Estimated Indicative Range</span>
+                            <div id="est-result" class="font-cinzel font-bold text-2xl sm:text-3xl text-gold-metallic my-1">
+                                ₱3,500 – ₱5,000
+                            </div>
+                            <p id="est-note" class="text-xs text-slate-300">
+                                Creditable toward acceptance fee if the firm is formally retained.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Legal FAQ Accordion -->
+                <div class="lg:col-span-7 space-y-4 reveal">
+                    <div class="mb-6">
+                        <span class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase">Client Guidance</span>
+                        <h3 class="font-cinzel font-bold text-2xl sm:text-3xl text-white mt-1">
+                            Frequently Asked <span class="text-gold-metallic">Legal Questions</span>
+                        </h3>
+                    </div>
+
+                    <div class="space-y-3" id="faq-container">
+                        <!-- FAQ 1 -->
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:text-gold-300 transition">
+                                <span class="text-sm sm:text-base">What documents should I bring to my initial consultation?</span>
+                                <i class="fa-solid fa-chevron-down text-gold-400 text-xs transition-transform duration-300"></i>
+                            </button>
+                            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                                Bring all relevant contracts, demand letters, court summonses, subpoenas, land titles (TCT/OCT), government IDs, and a chronological timeline of events. Even if documents are incomplete, our team can assist in retrieving official court or registry records.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:text-gold-300 transition">
+                                <span class="text-sm sm:text-base">Is my consultation confidential even if I do not immediately retain the firm?</span>
+                                <i class="fa-solid fa-chevron-down text-gold-400 text-xs transition-transform duration-300"></i>
+                            </button>
+                            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                                Yes. Under the Code of Professional Responsibility and Accountability, all communications shared with Atty. Alfredo Carmelo LAW OFFICE during a consultation are strictly privileged and confidential.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:text-gold-300 transition">
+                                <span class="text-sm sm:text-base">Do you represent clients residing abroad or in other provinces?</span>
+                                <i class="fa-solid fa-chevron-down text-gold-400 text-xs transition-transform duration-300"></i>
+                            </button>
+                            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                                Yes. We regularly represent OFWs, expatriates, and multinational corporations through Special Powers of Attorney (SPA), apostilled documentation, and encrypted video conferences while handling all local court appearances in person.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:text-gold-300 transition">
+                                <span class="text-sm sm:text-base">How quickly can the firm respond to an arrest, subpoena, or TRO?</span>
+                                <i class="fa-solid fa-chevron-down text-gold-400 text-xs transition-transform duration-300"></i>
+                            </button>
+                            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                                Our emergency litigation desk operates 24/7 for urgent custodial investigations, bail applications, and time-sensitive pleadings with statutory deadlines.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8. CONTACT CHAMBERS & COMPREHENSIVE LUXURY FOOTER
+    ====================================================================== -->
+    <footer id="contact" class="pt-16 pb-10 relative z-10 border-t border-gold-500/25 bg-gradient-to-b from-transparent to-black/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Heading for Chambers Contact -->
+            <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+                <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold tracking-[0.25em] uppercase">
+                    <span class="w-6 h-[1px] bg-gold-400"></span>
+                    <span>Visit or Contact Our Chambers</span>
+                    <span class="w-6 h-[1px] bg-gold-400"></span>
+                </div>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-4xl text-white mt-2">
+                    Atty. Carmelo <span class="text-gold-metallic">Law Office</span>
+                </h2>
+            </div>
+
+            <!-- Contact Cards Row with Exact Transcribed Details -->
+            <div class="grid md:grid-cols-3 gap-6 mb-10 reveal">
+                <!-- Card 1: Exact Address -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-4 border border-gold-400/30">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-300 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-cinzel font-bold text-white text-base">Office Address</h4>
+                            <p class="text-sm text-gold-100 font-medium mt-1 leading-relaxed">
+                                Brgy 5, San Francisco, Agusan del Sur 8501
+                            </p>
+                            <p class="text-xs text-slate-400 mt-1">Philippines</p>
+                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+                        <button onclick="copyTextToClipboard('Brgy 5, San Francisco, Agusan del Sur 8501', 'Office address copied to clipboard.')" class="text-gold-300 hover:text-white font-semibold inline-flex items-center gap-1.5 transition">
+                            <i class="fa-regular fa-copy"></i> Copy Address
+                        </button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Brgy+5,+San+Francisco,+Agusan+del+Sur+8501" target="_blank" rel="noopener noreferrer" class="text-gold-300 hover:text-white font-semibold inline-flex items-center gap-1.5 transition">
+                            <span>Google Maps</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Exact Contact Numbers -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-4 border border-gold-400/30">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-300 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-phone-volume text-xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h4 class="font-cinzel font-bold text-white text-base">Contact</h4>
+                            <div class="mt-2 space-y-2">
+                                <div class="flex items-center justify-between bg-black/30 px-3 py-1.5 rounded-lg border border-gold-500/20">
+                                    <a href="tel:09077780000" class="text-sm font-bold text-gold-200 hover:text-white tracking-wide">09077780000</a>
+                                    <button onclick="copyTextToClipboard('09077780000', 'Phone number 09077780000 copied.')" aria-label="Copy 09077780000" class="text-xs text-slate-300 hover:text-gold-300 px-1.5 py-0.5">
+                                        <i class="fa-regular fa-copy"></i>
+                                    </button>
+                                </div>
+                                <div class="flex items-center justify-between bg-black/30 px-3 py-1.5 rounded-lg border border-gold-500/20">
+                                    <a href="tel:09764144474" class="text-sm font-bold text-gold-200 hover:text-white tracking-wide">09764144474</a>
+                                    <button onclick="copyTextToClipboard('09764144474', 'Phone number 09764144474 copied.')" aria-label="Copy 09764144474" class="text-xs text-slate-300 hover:text-gold-300 px-1.5 py-0.5">
+                                        <i class="fa-regular fa-copy"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+                        <span>Direct Mobile & SMS Lines</span>
+                        <a href="tel:09077780000" class="text-gold-300 hover:text-white font-semibold">Call Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Exact Office Hours -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-4 border border-gold-400/30">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-300 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-cinzel font-bold text-white text-base">Office Hours</h4>
+                            <p class="text-sm font-bold text-gold-200 mt-1.5 tracking-wide">
+                                MONDAY TO FRIDAY
+                            </p>
+                            <p class="text-base font-cinzel font-bold text-white mt-0.5">
+                                8:30AM - 5:00PM
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+                        <span class="text-slate-300">Weekends & Holidays: Closed</span>
+                        <span id="footer-office-badge" class="font-bold text-emerald-300">Open Today</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Location & Frosted Glass Plaque Preview Banner -->
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 mb-14 border border-gold-400/35 reveal">
+                <div class="grid lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-7 space-y-3">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-400/30 text-gold-300 text-xs font-semibold uppercase tracking-wider">
+                            <i class="fa-solid fa-map-pin"></i> Agusan del Sur Chambers
+                        </span>
+                        <h3 class="font-cinzel font-bold text-2xl text-white">
+                            Conveniently Located in <span class="text-gold-metallic">Brgy 5, San Francisco</span>
+                        </h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Our chambers at <strong class="text-white">Brgy 5, San Francisco, Agusan del Sur 8501</strong> provide accessible, confidential legal consultation, notarial services, and litigation support for residents, families, and enterprises across Agusan del Sur and Caraga Region.
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-2">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Brgy+5,+San+Francisco,+Agusan+del+Sur+8501" target="_blank" rel="noopener noreferrer" class="btn-gold px-5 py-2.5 rounded-xl text-xs sm:text-sm inline-flex items-center gap-2">
+                                <i class="fa-solid fa-diamond-turn-right"></i> Get Directions to Office
+                            </a>
+                            <a href="tel:09077780000" class="px-5 py-2.5 rounded-xl glass-card text-gold-200 hover:text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-2 border border-gold-400/30">
+                                <i class="fa-solid fa-phone"></i> Call 09077780000
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Styled Frosted Door Plaque Tribute Card -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-2xl p-6 bg-gradient-to-br from-white/15 via-slate-200/10 to-crimson-950/60 backdrop-blur-xl border border-white/25 text-center shadow-xl">
+                            <div class="font-cinzel font-bold text-lg sm:text-xl tracking-wider text-gold-metallic">
+                                ATTY. CARMELO
+                            </div>
+                            <div class="font-cinzel text-xs tracking-[0.35em] text-slate-200 uppercase mt-0.5">
+                                LAW OFFICE
+                            </div>
+                            <div class="my-3 h-[1px] w-24 mx-auto bg-gold-400/40"></div>
+                            <div class="text-[11px] font-bold tracking-widest text-gold-300 uppercase">CONTACT</div>
+                            <div class="text-sm sm:text-base font-bold text-white tracking-wide mt-0.5">
+                                09077780000 | 09764144474
+                            </div>
+                            <div class="text-[11px] font-bold tracking-widest text-gold-300 uppercase mt-3">OFFICE HOURS</div>
+                            <div class="text-xs sm:text-sm font-semibold text-slate-100 mt-0.5">
+                                MONDAY TO FRIDAY | 8:30AM - 5:00PM
+                            </div>
+                            <div class="text-xs text-gold-200/90 mt-2">
+                                Brgy 5, San Francisco, Agusan del Sur 8501
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Footer Columns -->
+            <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <div class="md:col-span-5 space-y-4">
+                    <div>
+                        <h3 class="font-cinzel font-bold text-2xl text-gold-metallic">Atty. Alfredo Carmelo</h3>
+                        <p class="font-cinzel text-xs tracking-[0.35em] text-slate-200 uppercase">LAW OFFICE</p>
+                        <p class="font-playfair italic text-gold-300 text-base mt-1">Justice. Integrity. Service.</p>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-md">
+                        Committed to defending constitutional rights, safeguarding family and corporate assets, and delivering authoritative courtroom representation in San Francisco, Agusan del Sur and beyond.
+                    </p>
+                    <div class="text-xs text-slate-300 space-y-1">
+                        <div><i class="fa-solid fa-location-dot text-gold-400 mr-2"></i>Brgy 5, San Francisco, Agusan del Sur 8501</div>
+                        <div><i class="fa-solid fa-phone text-gold-400 mr-2"></i>09077780000 | 09764144474</div>
+                        <div><i class="fa-solid fa-clock text-gold-400 mr-2"></i>MONDAY TO FRIDAY | 8:30AM - 5:00PM</div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-cinzel font-bold text-sm text-gold-300 uppercase tracking-wider">Quick Navigation</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><a href="#home" class="hover:text-gold-300 transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold-300 transition">Principal Attorney Profile</a></li>
+                        <li><a href="#practice" class="hover:text-gold-300 transition">Practice Areas</a></li>
+                        <li><a href="#results" class="hover:text-gold-300 transition">Landmark Case Results</a></li>
+                        <li><a href="#consultation" class="hover:text-gold-300 transition">Book Consultation</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="font-cinzel font-bold text-sm text-gold-300 uppercase tracking-wider">Legal Insights Bulletin</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Receive quarterly digests on Philippine Supreme Court jurisprudence, corporate compliance updates, and property law advisories.
+                    </p>
+                    <form id="newsletter-form" class="flex gap-2 pt-1">
+                        <input type="email" required placeholder="Enter your email" class="w-full px-4 py-2.5 rounded-xl glass-input text-xs">
+                        <button type="submit" class="btn-gold px-4 py-2.5 rounded-xl text-xs shrink-0">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Legal Disclaimer & Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Atty. Alfredo Carmelo LAW OFFICE &bull; Brgy 5, San Francisco, Agusan del Sur 8501. All Rights Reserved.</p>
+                <p class="text-center sm:text-right max-w-xl">
+                    Disclaimer: Information on this website is for general informational purposes and does not constitute formal legal advice until a written engagement agreement is executed.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         INTERACTIVE GLASS MODALS (PRACTICE DETAILS, BOOKING RECEIPT, CLIENT PORTAL)
+    ====================================================================== -->
+
+    <!-- 1. Practice Area Detailed Glass Modal -->
+    <div id="practice-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="glass-panel rounded-3xl max-w-2xl w-full p-6 sm:p-8 border border-gold-400/50 shadow-2xl relative animate-float" style="animation: none;">
+            <button onclick="closePracticeModal()" aria-label="Close Modal" class="absolute top-5 right-5 w-10 h-10 rounded-xl glass-card flex items-center justify-center text-slate-300 hover:text-gold-300">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="practice-modal-content"></div>
+        </div>
+    </div>
+
+    <!-- 2. Consultation Confirmation Receipt Glass Modal -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="glass-panel rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-gold-400/50 shadow-2xl text-center">
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 text-crimson-950 flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <i class="fa-solid fa-check text-3xl"></i>
+            </div>
+            <h3 class="font-cinzel font-bold text-2xl text-gold-metallic">Consultation Logged</h3>
+            <p class="text-sm text-slate-300 mt-2">
+                Thank you. Your confidential intake dossier has been transmitted to <strong class="text-white">Atty. Alfredo Carmelo LAW OFFICE</strong>.
+            </p>
+            <div id="booking-receipt-details" class="glass-card rounded-2xl p-4 my-5 text-left text-xs space-y-2 text-slate-200"></div>
+            <button onclick="closeBookingModal()" class="w-full btn-gold py-3 rounded-xl text-sm">
+                Return to Chambers
+            </button>
+        </div>
+    </div>
+
+    <!-- 3. Client Portal Glass Modal -->
+    <div id="portal-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="glass-panel rounded-3xl max-w-md w-full p-6 sm:p-8 border border-gold-400/45 shadow-2xl relative">
+            <button onclick="closePortalModal()" aria-label="Close Portal" class="absolute top-5 right-5 w-9 h-9 rounded-xl glass-card flex items-center justify-center text-slate-300 hover:text-gold-300">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="text-center mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-gold-500/20 border border-gold-400/40 text-gold-300 flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-shield-halved text-xl"></i>
+                </div>
+                <h3 class="font-cinzel font-bold text-xl text-gold-metallic">Client Case Dossier Portal</h3>
+                <p class="text-xs text-slate-300 mt-1">Access pleadings, hearing schedules & encrypted documents</p>
+            </div>
+            <form id="portal-login-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-gold-200 uppercase mb-1.5">Docket / Client Reference ID</label>
+                    <input type="text" required placeholder="e.g., AC-2026-0842" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gold-200 uppercase mb-1.5">Access Passkey</label>
+                    <input type="password" required placeholder="••••••••••••" class="w-full px-4 py-3 rounded-xl glass-input text-sm">
+                </div>
+                <div id="portal-status" class="hidden text-xs text-amber-300 bg-amber-500/15 border border-amber-400/30 rounded-xl p-3"></div>
+                <button type="submit" class="w-full btn-gold py-3 rounded-xl text-sm">
+                    <i class="fa-solid fa-key mr-2"></i>Verify & Enter Vault
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Banner (No alert() used) -->
+    <div id="toast-banner" class="fixed bottom-6 right-6 z-50 hidden glass-panel px-5 py-3.5 rounded-2xl border border-gold-400/50 text-sm text-white shadow-2xl flex items-center gap-3">
+        <i class="fa-solid fa-circle-check text-gold-400"></i>
+        <span id="toast-message">Action completed.</span>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT INTERACTIVITY
+    ====================================================================== -->
+    <script>
+        // Practice Area Rich Data Repository
+        const practiceDetails = {
+            criminal: {
+                title: "Criminal Defense & Trial Advocacy",
+                subtitle: "Vigilant Constitutional Protection & Courtroom Defense",
+                description: "When personal liberty and reputation are on the line, immediate and decisive legal intervention is paramount. We represent clients across all stages of criminal proceedings.",
+                services: [
+                    "Custodial Investigation & Inquest Representation",
+                    "Bail Petitions & Motions to Quash Information",
+                    "Defense in Estafa, Cybercrime, White-Collar & Felony Cases",
+                    "Trial Cross-Examination & Appellate Briefs"
+                ],
+                timeline: "Immediate 24/7 Emergency Response Available"
+            },
+            civil: {
+                title: "Civil & Commercial Litigation",
+                subtitle: "Strategic Dispute Resolution & Asset Protection",
+                description: "We prosecute and defend complex civil actions with meticulous evidentiary preparation aimed at protecting your financial and contractual interests.",
+                services: [
+                    "Breach of Contract & Specific Performance Suits",
+                    "Collection of Sum of Money & Damages Claims",
+                    "Temporary Restraining Orders (TRO) & Preliminary Injunctions",
+                    "Commercial Arbitration & Court-Annexed Mediation"
+                ],
+                timeline: "Comprehensive Case Assessment within 48 Hours"
+            },
+            corporate: {
+                title: "Corporate & Business Law",
+                subtitle: "Executive Legal Architecture for Growing Enterprises",
+                description: "From incorporation to high-value commercial negotiations, we serve as trusted legal architects for business owners, directors, and investors.",
+                services: [
+                    "SEC Incorporation, By-Laws & Corporate Governance",
+                    "Commercial Contract Drafting, Review & Risk Audits",
+                    "Mergers, Acquisitions & Joint Venture Agreements",
+                    "Monthly Corporate Retainer & Regulatory Compliance"
+                ],
+                timeline: "Flexible Retainer & Project-Based Engagements"
+            },
+            realestate: {
+                title: "Real Estate & Land Disputes",
+                subtitle: "Safeguarding Ownership, Titles & Property Investments",
+                description: "We resolve intricate land ownership conflicts and execute airtight property transfers backed by exhaustive due diligence.",
+                services: [
+                    "Accion Reivindicatoria, Quieting of Title & Boundary Disputes",
+                    "Unlawful Detainer & Forcible Entry (Ejectment) Cases",
+                    "Deed of Absolute Sale, Donation & Mortgage Conveyancing",
+                    "Registry of Deeds & Assessor Title Verification"
+                ],
+                timeline: "Full Title & Due Diligence Audit in 3–5 Business Days"
+            },
+            family: {
+                title: "Family, Succession & Estate Law",
+                subtitle: "Discreet, Compassionate Counsel for Family Legacy",
+                description: "We handle sensitive domestic matters and generational wealth transfers with the utmost dignity, privacy, and legal precision.",
+                services: [
+                    "Declaration of Nullity & Annulment of Marriage",
+                    "Child Custody, Support & Adoption Proceedings",
+                    "Drafting of Last Wills, Testaments & Estate Planning",
+                    "Judicial Probate & Extrajudicial Settlement of Estate"
+                ],
+                timeline: "Private & Confidential Chambers Consultations"
+            },
+            labor: {
+                title: "Labor & Employment Advocacy",
+                subtitle: "Balanced Representation Before Labor Tribunals",
+                description: "We guide employers on compliant HR governance while fiercely defending employees against unlawful termination and unpaid statutory benefits.",
+                services: [
+                    "NLRC Position Papers & Illegal Dismissal Litigation",
+                    "Executive Employment & Non-Compete Agreements",
+                    "Company Code of Conduct & Due Process Audits",
+                    "Labor Standards & Collective Bargaining Advisory"
+                ],
+                timeline: "Rapid Position Paper & Mandatory Conference Prep"
+            }
+        };
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Practice Area Category Filter
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-gold-500', 'text-crimson-950', 'shadow-md');
+                    b.classList.add('glass-panel', 'text-slate-200');
+                });
+                btn.classList.remove('glass-panel', 'text-slate-200');
+                btn.classList.add('bg-gold-500', 'text-crimson-950', 'shadow-md');
+
+                const filter = btn.getAttribute('data-filter');
+                document.querySelectorAll('.practice-item').forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Open Practice Detail Modal
+        function openPracticeModal(key) {
+            const data = practiceDetails[key];
+            if (!data) return;
+            const content = document.getElementById('practice-modal-content');
+            content.innerHTML = `
+                <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">${data.subtitle}</span>
+                <h3 class="font-cinzel font-bold text-2xl sm:text-3xl text-gold-metallic mt-1 mb-3">${data.title}</h3>
+                <p class="text-sm text-slate-200 leading-relaxed mb-5">${data.description}</p>
+                <div class="glass-card rounded-2xl p-5 mb-5">
+                    <h4 class="font-cinzel font-bold text-sm text-gold-300 uppercase tracking-wider mb-3">Key Scope of Services</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-200">
+                        ${data.services.map(s => `<li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-gold-400 mt-1 text-xs"></i><span>${s}</span></li>`).join('')}
+                    </ul>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                    <span class="text-xs text-gold-200"><i class="fa-solid fa-clock mr-1.5 text-gold-400"></i>${data.timeline}</span>
+                    <button onclick="selectPracticeForBooking('${data.title}')" class="w-full sm:w-auto btn-gold px-6 py-3 rounded-xl text-xs sm:text-sm">
+                        Consult on This Matter
+                    </button>
+                </div>
+            `;
+            const modal = document.getElementById('practice-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePracticeModal() {
+            const modal = document.getElementById('practice-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function selectPracticeForBooking(title) {
+            closePracticeModal();
+            const select = document.getElementById('client-practice');
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value === title) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('consultation').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Consultation Form Submission & Receipt Modal
+        document.getElementById('consultation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const refCode = 'AC-' + Math.floor(100000 + Math.random() * 900000);
+            const name = document.getElementById('client-name').value;
+            const practice = document.getElementById('client-practice').value;
+            const mode = document.getElementById('client-mode').value;
+            const date = document.getElementById('client-date').value;
+            const time = document.getElementById('client-time').value;
+
+            document.getElementById('booking-receipt-details').innerHTML = `
+                <div class="flex justify-between border-b border-white/10 pb-1.5"><span class="text-slate-400">Docket Ref:</span><span class="font-bold text-gold-300">${refCode}</span></div>
+                <div class="flex justify-between border-b border-white/10 pb-1.5"><span class="text-slate-400">Client:</span><span class="font-medium">${name}</span></div>
+                <div class="flex justify-between border-b border-white/10 pb-1.5"><span class="text-slate-400">Practice Area:</span><span class="font-medium">${practice}</span></div>
+                <div class="flex justify-between border-b border-white/10 pb-1.5"><span class="text-slate-400">Schedule:</span><span class="font-medium">${date} at ${time}</span></div>
+                <div class="flex justify-between border-b border-white/10 pb-1.5"><span class="text-slate-400">Venue:</span><span class="font-medium">${mode}</span></div>
+                <div class="pt-1 text-[11px] text-gold-200">Chambers: Brgy 5, San Francisco, Agusan del Sur 8501 | Tel: 09077780000 / 09764144474</div>
+            `;
+
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            this.reset();
+        });
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Client Portal Modal Controls
+        function openPortalModal() {
+            const modal = document.getElementById('portal-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePortalModal() {
+            const modal = document.getElementById('portal-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.getElementById('portal-status').classList.add('hidden');
+        }
+
+        document.getElementById('portal-login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const status = document.getElementById('portal-status');
+            status.textContent = "Verifying encrypted docket credentials... Please contact chambers at 09077780000 or 09764144474 (Mon–Fri, 8:30AM–5:00PM) if you require a fresh client passkey.";
+            status.classList.remove('hidden');
+        });
+
+        // Fee Estimator Calculator
+        function calculateEstimate() {
+            const service = document.getElementById('est-service').value;
+            const mult = parseFloat(document.getElementById('est-complexity').value);
+            const ranges = {
+                consult: [3500, 5000, "Creditable toward acceptance fee if the firm is formally retained."],
+                notarial: [5000, 15000, "Includes legal review, custom drafting, and notarial execution."],
+                retainer: [18000, 35000, "Monthly advisory, contract review, and priority phone/email counsel."],
+                litigation: [45000, 95000, "Indicative acceptance fee; formal quotation follows conflict & dossier review."]
+            };
+            const [min, max, note] = ranges[service];
+            const estMin = Math.round((min * mult) / 500) * 500;
+            const estMax = Math.round((max * mult) / 500) * 500;
+
+            document.getElementById('est-result').textContent = `₱${estMin.toLocaleString()} – ₱${estMax.toLocaleString()}`;
+            document.getElementById('est-note').textContent = note;
+        }
+
+        // FAQ Accordion Toggle
+        function toggleFaq(btn) {
+            const answer = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            answer.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Newsletter Form Toast
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.reset();
+            showToast("Subscribed to Atty. Alfredo Carmelo Legal Insights Bulletin.");
+        });
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-banner');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 4000);
+        }
+
+        // One-Click Copy to Clipboard Helper (iframe-safe fallback)
+        function copyTextToClipboard(text, successMsg) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(successMsg);
+            } catch (err) {
+                showToast('Copied: ' + text);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Live Office Hours Checker (Monday to Friday | 8:30AM - 5:00PM)
+        function updateLiveOfficeStatus() {
+            const now = new Date();
+            // Convert to Philippine Standard Time (UTC+8)
+            const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+            const phTime = new Date(utc + (3600000 * 8));
+            const day = phTime.getDay(); // 0 = Sun, 1 = Mon ... 5 = Fri, 6 = Sat
+            const minutes = phTime.getHours() * 60 + phTime.getMinutes();
+
+            const isWeekday = day >= 1 && day <= 5;
+            const isOpen = isWeekday && minutes >= (8 * 60 + 30) && minutes < (17 * 60);
+
+            const navBadge = document.getElementById('live-office-badge');
+            const navText = document.getElementById('live-office-text');
+            const formBadge = document.getElementById('form-office-status');
+            const footerBadge = document.getElementById('footer-office-badge');
+
+            if (isOpen) {
+                if (navText) navText.textContent = 'Open Now';
+                if (navBadge) navBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/35';
+                if (formBadge) {
+                    formBadge.textContent = 'Open Now';
+                    formBadge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/30';
+                }
+                if (footerBadge) {
+                    footerBadge.textContent = 'Currently Open (Until 5:00PM)';
+                    footerBadge.className = 'font-bold text-emerald-300';
+                }
+            } else {
+                if (navText) navText.textContent = 'Closed • Opens Mon–Fri 8:30AM';
+                if (navBadge) navBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-amber-500/20 text-amber-200 border border-amber-400/35';
+                if (formBadge) {
+                    formBadge.textContent = 'After Hours';
+                    formBadge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase bg-amber-500/20 text-amber-200 border border-amber-400/30';
+                }
+                if (footerBadge) {
+                    footerBadge.textContent = 'Closed • Opens 8:30AM';
+                    footerBadge.className = 'font-bold text-amber-300';
+                }
+            }
+        }
+        updateLiveOfficeStatus();
+        setInterval(updateLiveOfficeStatus, 60000);
+
+        // Scroll Reveal Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Set default minimum date on consultation date picker to today
+        const dateInput = document.getElementById('client-date');
+        if (dateInput) {
+            dateInput.min = new Date().toISOString().split('T')[0];
+        }
+    </script>
+</body>
+</html>
